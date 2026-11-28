@@ -37,6 +37,7 @@ export const topics = [
     slug: 'adhd',
     name: 'ADHD',
     tint: 'var(--calm)',
+    metaTitle: 'ADHD organization, focus and time: guides, tools and printables | Knot Alone',
     question: 'Why can I do the hard thing but not the easy one?',
     answer: 'Because the system runs on interest and urgency, not on importance.',
     intro:
