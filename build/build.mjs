@@ -665,7 +665,7 @@ async function buildTopics(articles) {
     <section class="section"><div class="wrap">${newsletterCard({ compact: true })}</div></section>`;
 
     await emit(`/topics/${t.slug}/`, layout({
-      title: `${t.name} — ${t.question} | Knot Alone`,
+      title: t.metaTitle || `${t.name} — ${t.question} | Knot Alone`,
       description: `${t.answer} ${t.intro}`.slice(0, 300),
       path: `/topics/${t.slug}/`,
       body,
