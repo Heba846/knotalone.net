@@ -474,6 +474,13 @@ function parseSources(data) {
   return out;
 }
 
+function bylineBox(name) {
+  return `<aside class="author-box">
+    <span class="eyebrow">Written by</span>
+    <p><strong>${esc(name)}</strong></p>
+  </aside>`;
+}
+
 function authorBox() {
   return `<aside class="author-box">
     <span class="eyebrow">Written by</span>
@@ -559,7 +566,7 @@ async function buildArticles(articles) {
           <h1>${esc(a.title)}</h1>
           <p class="lede">${esc(a.summary)}</p>
           <div class="row dim" style="gap:.8rem">
-            <span>By <a href="${AUTHOR_URL}">${esc(site.author.name)}</a></span><span>·</span><span>${a.readingTime} min read</span><span>·</span><span>Updated ${esc(a.dateLabel)}</span>
+            <span>By ${a.byline ? esc(a.byline) : `<a href="${AUTHOR_URL}">${esc(site.author.name)}</a>`}</span><span>·</span><span>${a.readingTime} min read</span><span>·</span><span>Updated ${esc(a.dateLabel)}</span>
             ${saveButton('article:' + a.slug, 'Save')}
           </div>
         </header>
@@ -570,7 +577,7 @@ async function buildArticles(articles) {
             ${a.video ? '<p class="video__note">Nothing loads from YouTube until you press play.</p>' : ''}
             ${a.html}
             ${sourcesBlock(a.sources)}
-            ${authorBox()}
+            ${a.byline ? bylineBox(a.byline) : authorBox()}
             <hr>
             <p class="dim">Knot Alone is educational and does not diagnose or treat anything. If you are in crisis, contact local emergency services or a crisis line in your country.</p>
           </div>
@@ -616,7 +623,7 @@ async function buildArticles(articles) {
           wordCount: stripHtml(a.html).split(' ').length,
           timeRequired: `PT${a.readingTime}M`,
           about: a.tags.map((t) => ({ '@type': 'Thing', name: topicOf(t)?.name || t })),
-          author: authorRef(),
+          author: a.byline ? { '@type': 'Person', name: a.byline } : authorRef(),
           publisher: { '@id': ORG_ID },
           image: abs('/assets/og-default.png'),
           ...(a.sources.length ? { citation: a.sources.map((x) => ({ '@type': 'CreativeWork', name: x.text, ...(x.url ? { url: x.url } : {}) })) } : {}),
