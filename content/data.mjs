@@ -148,6 +148,7 @@ export const freebies = [
       '<h3>How the three parts fit together</h3><p>The reset has three parts. Start with the brain dump, so what is circling in your head lands somewhere outside it. Then pick one thing and use a reset card to get moving. At the end of the week, do the weekly reset so the next week starts from a cleared page instead of a pile.</p>',
       '<h3>Where to go next</h3><p>If starting is the hard part, read <a href=\"/articles/why-starting-is-the-hardest-part-adhd/\">why starting is the hardest part with ADHD</a>. If time slips away from you, see <a href=\"/articles/adhd-time-blindness/\">ADHD time blindness</a>. For a full walkthrough of building a system that holds up on bad days, read <a href=\"/articles/organize-your-life-with-adhd/\">how to organize your life with ADHD</a>. The <a href=\"/free/weekly-knot-planner/\">Weekly Knot Planner</a> and <a href=\"/free/task-starter-cards/\">Task Starter Cards</a> are free one-page companions.</p>',
     ],
+  },
   { slug: 'feelings-weather-kids', title: 'Feelings Weather Chart (Kids)', kind: 'Kids printable', topic: 'healing', desc: 'For ages 4–8: name the feeling as weather, because weather passes.', file: '/assets/printables/feelings-weather-kids.pdf' },
 ];
 
