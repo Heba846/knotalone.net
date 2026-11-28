@@ -929,6 +929,7 @@ async function buildFree() {
           <h3>How to use it</h3>
           <p class="muted">Print it and put it where the problem actually happens — beside the bed, in the bag, on the fridge. A tool you have to go looking for is a tool you will not use at the moment you need it.</p>
         </div>
+        ${(f.extra || []).map((h) => `<div class="stack">${h}</div>`).join('')}
       </div>
     </section>
     <section class="section section--tight"><div class="wrap stack-lg"><h2>More free pages</h2><div class="grid" style="gap:.8rem">${freebies.filter((x) => x.slug !== f.slug).slice(0, 3).map(freebieRow).join('')}</div></div></section>`;
