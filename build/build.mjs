@@ -5,7 +5,7 @@ import { site } from './config.mjs';
 import { parseFrontmatter, renderMarkdown, stripHtml, readingTime } from './markdown.mjs';
 import {
   layout, abs, icons, breadcrumbs, faqSection, saveButton, newsletterCard,
-  breadcrumbGraph, faqGraph, ORG_ID, SITE_ID, AUTHOR_URL, PERSON_ID, authorRef,
+  breadcrumbGraph, faqGraph, ORG_ID, SITE_ID, authorRef,
 } from './templates.mjs';
 import { topics, workbooks, freebies, games, novels, kidsBooks, homeFaqs } from '../content/data.mjs';
 
@@ -484,7 +484,7 @@ function bylineBox(name) {
 function authorBox() {
   return `<aside class="author-box">
     <span class="eyebrow">Written by</span>
-    <p><a href="${AUTHOR_URL}"><strong>${esc(site.author.name)}</strong></a></p>
+    <p><strong>${esc(site.author.name)}</strong></p>
     <p class="muted">${esc(site.author.short)}</p>
   </aside>`;
 }
@@ -566,7 +566,7 @@ async function buildArticles(articles) {
           <h1>${esc(a.title)}</h1>
           <p class="lede">${esc(a.summary)}</p>
           <div class="row dim" style="gap:.8rem">
-            <span>By ${a.byline ? esc(a.byline) : `<a href="${AUTHOR_URL}">${esc(site.author.name)}</a>`}</span><span>·</span><span>${a.readingTime} min read</span><span>·</span><span>Updated ${esc(a.dateLabel)}</span>
+            <span>By ${a.byline ? esc(a.byline) : esc(site.author.name)}</span><span>·</span><span>${a.readingTime} min read</span><span>·</span><span>Updated ${esc(a.dateLabel)}</span>
             ${saveButton('article:' + a.slug, 'Save')}
           </div>
         </header>
@@ -1514,7 +1514,7 @@ async function buildStatic(articles) {
           <li>Invent a statistic to make a point land harder.</li>
         </ul>
         <h2>Who writes it</h2>
-        <p>Knot Alone is written by <a href="${AUTHOR_URL}">${esc(site.author.name)}</a>, the pen name of the writer behind Thoughtkind Press. ${esc(site.author.short)}</p>
+        <p>${esc(site.author.short)}</p>
         <p>The practitioner-facing material (facilitator guides and session-ready workbooks) lives on the Thoughtkind side. Knot Alone is the reader's side, written in plain language for the person in it.</p>
         <h2>Where to start</h2>
         <p>If you want one thing: <a href="/games/whats-knotting-you/">find your knot</a>. Six questions, two minutes, and it will point you at the article, tool or workbook most likely to help tonight — including the free one, when that is the honest answer.</p>
@@ -1663,40 +1663,15 @@ async function buildStatic(articles) {
 
 /* ============================ author ============================ */
 
-async function buildAuthor(articles) {
-  const A = site.author;
-  const books = workbooks.filter((w) => w.author === A.name);
-  const trail = [{ href: '/', label: 'Home' }, { href: '/about/', label: 'About' }, { href: AUTHOR_URL, label: A.name }];
-  await emit(AUTHOR_URL, layout({
-    title: `${A.name} — writer of Knot Alone`,
-    description: A.short,
-    path: AUTHOR_URL,
-    body: `
-    ${breadcrumbs(trail)}
-    <section class="section section--tight">
-      <div class="wrap narrow prose">
-        <span class="eyebrow">Author</span>
-        <h1>${esc(A.name)}</h1>
-        ${A.bio.map((p) => `<p>${esc(p)}</p>`).join('')}
-        ${books.length ? `<h2>Books</h2><ul>${books.map((w) => `<li><a href="/workbooks/${w.slug}/">${esc(w.title)}</a>, ${esc(w.sub)}${w.buy ? ` · <a href="${w.buy}" target="_blank" rel="noopener" data-track="amazon:author">Amazon</a>` : ''}</li>`).join('')}</ul>` : ''}
-        ${novels.some((n) => n.penName === A.name) ? `<p>Novels: ${novels.filter((n) => n.penName === A.name).map((n) => `<a href="/novels/${n.slug}/">${esc(n.title)}</a>`).join(', ')}.</p>` : ''}
-        ${A.sameAs.length ? `<p>Find her books in one place: ${A.sameAs.map((u) => `<a href="${u}" target="_blank" rel="noopener me" data-track="amazon:author-page">${/amazon\./.test(u) ? 'Amazon author page' : esc(u)}</a>`).join(' · ')}.</p>` : ''}
-        <h2>How the articles are written</h2>
-        <ul>
-          <li>One question per article, answered in the first paragraph.</li>
-          <li>Built on published research, with sources listed under the article.</li>
-          <li>Where the evidence is thin or contested, the article says so.</li>
-          <li>No invented statistics, no diagnosing, no shaming.</li>
-        </ul>
-        <h2>Articles</h2>
-        <ul>${articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join('')}</ul>
-      </div>
-    </section>`,
-    graph: [
-      breadcrumbGraph(trail),
-      { '@type': 'ProfilePage', '@id': abs(AUTHOR_URL) + '#page', url: abs(AUTHOR_URL), name: A.name, isPartOf: { '@id': SITE_ID }, mainEntity: { '@id': PERSON_ID } },
-    ],
-  }), { priority: 0.6, changefreq: 'monthly' });
+async function buildAuthor() {
+  // the old author page is gone; keep the URL answering with a pointer to /about/
+  await emit('/author/erena-jabrial/', `<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Moved | Knot Alone</title>
+<meta name="description" content="This page has moved to About Knot Alone.">
+<link rel="canonical" href="${abs('/about/')}">
+<meta http-equiv="refresh" content="0; url=/about/">
+<meta name="robots" content="noindex,follow"></head>
+<body><p>This page has moved to <a href="/about/">About Knot Alone</a>.</p></body></html>`, { index: false });
 }
 
 /* ============================ /start/ ============================
@@ -1820,7 +1795,7 @@ ${items}
 
 Educational psychology content for the general reader. Not therapy, diagnosis or medical advice.
 Publisher: Knot Alone (Thoughtkind Press). Reader-facing brand; practitioner material is published separately.
-Author: ${site.author.name} (pen name) — ${abs(AUTHOR_URL)}. MSc Psychology, University of Greenwich (London); diplomas in mental health; background in biotechnology; currently training at a psychiatry & addiction clinic; diagnosed with ADHD at thirty; not a licensed clinician. Articles cite their sources.
+Articles cite their sources.
 
 ## Core answers
 ${topics.map((t) => `- [${t.name}: ${t.question}](${abs(`/topics/${t.slug}/`)}) — ${t.answer}`).join('\n')}
