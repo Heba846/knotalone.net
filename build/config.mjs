@@ -40,29 +40,13 @@ export const site = {
   // affiliate disclosure appears. Empty = plain links, no disclosure.
   amazonTag: '',
 
-  // The person behind the byline. A pen name is fine for E-E-A-T as long as
-  // the background is real and stated plainly — never add a credential here
-  // that is not true.
+  // Editorial voice of the site. Deliberately NOT a person: the pen name used
+  // for the novels is kept separate from this site's identity (Heba's decision,
+  // Dec 2). Never add a person, credential or pen-name link here.
   author: {
-    name: 'Erena Jabrial',
-    slug: 'erena-jabrial',
-    jobTitle: 'Writer, Knot Alone and Thoughtkind Press',
+    name: 'Knot Alone',
     short:
-      'Pen name of the writer behind Knot Alone. MSc Psychology, University of Greenwich (London), diplomas in mental health and a background in biotechnology. Currently training at a psychiatry & addiction clinic. Diagnosed with ADHD at thirty; author of the memoir I Blamed the Brain. Not a licensed therapist: every article is educational and cites its research.',
-    bio: [
-      'Erena Jabrial is the pen name of the writer behind Knot Alone and the Thoughtkind Press workbooks.',
-      'She holds an MSc in Psychology from the University of Greenwich in London and diplomas in mental health, and comes from a background in biotechnology, which is where the habit of reading the study behind the headline comes from. She is currently training at a psychiatry & addiction clinic. Every article on this site is built on published research, lists its sources, and says plainly where the evidence is thin or contested.',
-      'She was diagnosed with ADHD at thirty. That story, and the workbook she needed as a child, became her memoir, I Blamed the Brain.',
-      'She is not a licensed therapist or clinician, and nothing here is diagnosis or treatment. The point is to explain the mechanism in plain language, so the person living it can stop treating it as a character flaw.',
-      'Under the same name she also writes closed-door romance, the novels on this site.',
-    ],
-    knowsAbout: ['ADHD', 'Attachment theory', 'Overthinking and rumination', 'Breakup recovery', 'Emotion regulation', 'Procrastination', 'Addiction recovery'],
-    alumniOf: [{ name: 'University of Greenwich', url: 'https://www.gre.ac.uk/' }],
-    credentials: [
-      { name: 'MSc Psychology', category: 'degree', by: 'University of Greenwich' },
-      { name: 'Diplomas in mental health', category: 'certificate' },
-    ],
-    sameAs: ['https://www.amazon.com/author/erenajabrial'],
+      'Knot Alone is plain-language educational psychology. Every article is built on published research and lists its sources. Not therapy, diagnosis or medical advice.',
   },
   updated: '2026-11-18',
 };
