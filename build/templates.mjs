@@ -84,9 +84,7 @@ function metaBlock({ title, description, path, image, type = 'website', publishe
 /* ---------------- structured data ---------------- */
 export const ORG_ID = abs('/#organization');
 export const SITE_ID = abs('/#website');
-export const AUTHOR_URL = `/author/${site.author.slug}/`;
-export const PERSON_ID = abs(AUTHOR_URL) + '#person';
-export const authorRef = () => ({ '@type': 'Person', '@id': PERSON_ID, name: site.author.name, url: abs(AUTHOR_URL) });
+export const authorRef = () => ({ '@id': ORG_ID });
 
 export function baseGraph() {
   return [
@@ -102,20 +100,6 @@ export function baseGraph() {
         .filter(Boolean)
         .concat(site.youtube ? [site.youtube] : [])
         .concat(site.gumroad ? [site.gumroad] : []),
-      founder: { '@id': PERSON_ID },
-    },
-    {
-      '@type': 'Person',
-      '@id': PERSON_ID,
-      name: site.author.name,
-      url: abs(AUTHOR_URL),
-      jobTitle: site.author.jobTitle,
-      description: site.author.short,
-      knowsAbout: site.author.knowsAbout,
-      ...(site.author.alumniOf?.length ? { alumniOf: site.author.alumniOf.map((u) => ({ '@type': 'CollegeOrUniversity', name: u.name, ...(u.url ? { sameAs: u.url } : {}) })) } : {}),
-      ...(site.author.credentials?.length ? { hasCredential: site.author.credentials.map((c) => ({ '@type': 'EducationalOccupationalCredential', name: c.name, credentialCategory: c.category, ...(c.by ? { recognizedBy: { '@type': 'CollegeOrUniversity', name: c.by } } : {}) })) } : {}),
-      worksFor: { '@id': ORG_ID },
-      ...(site.author.sameAs.length ? { sameAs: site.author.sameAs } : {}),
     },
     {
       '@type': 'WebSite',
