@@ -1711,6 +1711,8 @@ async function buildStart(articles) {
   }), { index: false });
 }
 
+const INDEXNOW_KEY = 'b8771f0010739f54e619a0b38b757874';
+
 async function buildFeeds(articles) {
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -1757,6 +1759,11 @@ Allow: /
 Sitemap: ${abs('/sitemap.xml')}
 `
   );
+
+  // IndexNow key — lets Bing, Yandex and Seznam pick up new or changed pages
+  // immediately instead of waiting for a crawl. The key file must be served
+  // from the site root and contain the key itself.
+  await writeFile(path.join(OUT, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY + '\n');
 
   const items = articles
     .slice(0, 20)
