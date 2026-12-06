@@ -1696,6 +1696,10 @@ async function buildAuthor() {
     { href: AUTHOR_PATH, label: PEN_NAME },
   ];
 
+  // author portrait: rendered only when the file is in the repo
+  const portrait = '/assets/covers/erena-jabrial.jpg';
+  const hasPortrait = existsSync(path.join(ROOT, 'src', 'assets', 'covers', 'erena-jabrial.jpg'));
+
   const blurbStart = (n) => {
     const p = (n.blurb || '').split('\n\n')[0].trim();
     if (p.length <= 240) return p;
@@ -1715,6 +1719,7 @@ async function buildAuthor() {
     <div class="wrap stack-lg">
       <div class="stack" style="max-width:60ch">
         <span class="eyebrow">Novels · author</span>
+        ${hasPortrait ? `<img src="${portrait}" alt="Portrait of ${esc(PEN_NAME)}" width="120" height="120" loading="lazy" decoding="async" style="width:120px;height:120px;border-radius:50%;object-fit:cover;box-shadow:var(--shadow)">` : ''}
         <h1>${esc(PEN_NAME)}</h1>
         <p class="lede">${esc(PEN_NAME)} writes closed-door romance: the marriage of convenience, the runaway groom, the secret baby. A heroine who works things out for herself, and a guaranteed happy ending.</p>
         <p class="muted">Two books are out now, on Kindle and in paperback. Both are 18+: closed-door, no explicit scenes, but the stories carry violence, coercion and real danger — each book page says where.</p>
@@ -1804,6 +1809,7 @@ async function buildAuthor() {
         name: PEN_NAME,
         url: abs(AUTHOR_PATH),
         jobTitle: 'Author',
+        ...(hasPortrait ? { image: abs(portrait) } : {}),
         description: `${PEN_NAME} writes closed-door romance novels.`,
         knowsAbout: ['Romance fiction', 'Closed-door romance', 'Second chance romance', 'Mafia romance'],
         ...(novels.length
