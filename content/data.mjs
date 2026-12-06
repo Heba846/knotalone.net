@@ -87,6 +87,7 @@ export const workbooks = [
   },
   {
     slug: 'how-to-get-over-someone-you-still-love',
+    cover: '/assets/covers/how-to-get-over-someone-you-still-love.jpg',
     title: 'How to Get Over Someone You Still Love',
     sub: "30 days of practical steps for grief, self-worth and life after a separation you didn't choose",
     topic: 'breakups',
@@ -103,6 +104,7 @@ export const workbooks = [
   },
   {
     slug: 'you-dont-need-the-text-back',
+    cover: '/assets/covers/you-dont-need-the-text-back.jpg',
     title: "You Don't Need the Text Back",
     sub: 'Practical exercises for relationship anxiety and building self-trust',
     topic: 'attachment',
@@ -119,6 +121,7 @@ export const workbooks = [
   },
   {
     slug: 'sudoku-for-a-busy-mind',
+    cover: '/assets/covers/sudoku-for-a-busy-mind.jpg',
     title: 'Sudoku for a Busy Mind',
     sub: '60 calming puzzles in sets of ten for ADHD, anxious and overthinking minds, with a workspace page beside every puzzle',
     topic: 'overthinking',
