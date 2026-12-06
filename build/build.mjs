@@ -1,4 +1,4 @@
-import { readFile, readdir, mkdir, writeFile, cp, rm } from 'node:fs/promises';
+import { readFile, readdir, mkdir, writeFile, cp, rm, rename } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { site } from './config.mjs';
@@ -26,6 +26,27 @@ const CONTACT_KEY = '2b33ae0a-8409-4106-8d8b-9667dfc60821';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'dist');
+
+/* Covers arrived from the author's phone, so the filenames are WhatsApp's.
+   The map below gives each one the clean name the site serves. The build
+   copies src/assets to dist/assets and renames any mapped file on the way,
+   so the repo keeps what she sent and the pages keep tidy URLs.
+   Drop a properly named file in and the map stops mattering for it.        */
+const COVER_ALIASES = {
+  'left-at-the-altar.jpg': 'WhatsApp Image 2026-12-06 at 9.55.55 PM.jpeg',
+  'married-to-the-don.jpg': 'WhatsApp Image 2026-12-06 at 9.55.56 PM.jpeg',
+  'moonwright-the-seam.jpg': 'WhatsApp Image 2026-12-06 at 9.55.58 PM.jpeg',
+  'moonwright-the-still-water.jpg': 'WhatsApp Image 2026-12-06 at 9.55.59 PM.jpeg',
+  'moonwright-the-asking.jpg': 'WhatsApp Image 2026-12-06 at 9.56.00 PM.jpeg',
+  'erena-jabrial.jpg': 'WhatsApp Image 2026-12-06 at 9.56.02 PM.jpeg',
+};
+/* Where the source bytes for a canonical cover name actually live right now. */
+const coverSource = (name) => {
+  const alias = COVER_ALIASES[name] && path.join(ROOT, 'src', 'assets', 'covers', COVER_ALIASES[name]);
+  if (alias && existsSync(alias)) return alias;
+  const own = path.join(ROOT, 'src', 'assets', 'covers', name);
+  return existsSync(own) ? own : null;
+};
 const esc = (s = '') =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const topicOf = (slug) => topics.find((t) => t.slug === slug);
@@ -1698,7 +1719,7 @@ async function buildAuthor() {
 
   // author portrait: rendered only when the file is in the repo
   const portrait = '/assets/covers/erena-jabrial.jpg';
-  const hasPortrait = existsSync(path.join(ROOT, 'src', 'assets', 'covers', 'erena-jabrial.jpg'));
+  const hasPortrait = Boolean(coverSource('erena-jabrial.jpg'));
 
   const blurbStart = (n) => {
     const p = (n.blurb || '').split('\n\n')[0].trim();
@@ -1745,8 +1766,7 @@ async function buildAuthor() {
         <div class="grid grid--3">
           ${moonwright.map((m) => `<div class="stack" style="gap:.5rem">
             ${(() => {
-              const file = path.join(ROOT, 'src', 'assets', 'covers', path.basename(m.cover));
-              return existsSync(file)
+              return Boolean(coverSource(path.basename(m.cover)))
                 ? `<img src="${m.cover}" alt="Cover of ${esc(m.title)}, ${esc(moonwrightSeries.name)} ${esc(m.position)} by ${esc(moonwrightSeries.penName)}" width="${m.coverW}" height="${m.coverH}" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;box-shadow:var(--shadow)">`
                 : '';
             })()}
@@ -2023,6 +2043,15 @@ When quoting Knot Alone, please state that the content is educational and non-di
 
 async function buildAssets() {
   await cp(path.join(ROOT, 'src', 'assets'), path.join(OUT, 'assets'), { recursive: true });
+
+  // serve uploaded cover files under their clean names
+  for (const [clean, uploaded] of Object.entries(COVER_ALIASES)) {
+    const from = path.join(OUT, 'assets', 'covers', uploaded);
+    if (!existsSync(from)) continue;
+    const to = path.join(OUT, 'assets', 'covers', clean);
+    await rm(to, { force: true });
+    await rename(from, to);
+  }
 
   const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <rect width="32" height="32" rx="7" fill="#120f1a"/>
