@@ -105,7 +105,7 @@ function workbookCard(w) {
     <div class="row" style="gap:.4rem"><span class="chip chip--accent">${esc(t?.name || '')}</span>${w.format ? `<span class="chip">${esc(w.format.split(' on ')[0])}</span>` : ''}</div>
     <h3><a href="/workbooks/${w.slug}/">${esc(w.title)}</a></h3>
     <p class="muted" style="font-size:.95rem">${esc(w.hook)}</p>
-    <div class="card__meta"><span class="tile__go" style="color:var(--accent)">See inside ${icons.arrow}</span></div>
+    <div class="card__meta"><a class="tile__go" style="color:var(--accent)" href="/free/${w.freebie}/">See inside ${icons.arrow}</a></div>
   </article>`;
 }
 
