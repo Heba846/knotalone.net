@@ -102,7 +102,7 @@ function gameCard(g) {
 function workbookCard(w) {
   const t = topicOf(w.topic);
   return `<article class="card" data-tags="${esc(w.topic)}" data-index="${esc(w.title + ' ' + w.sub)}">
-    ${w.cover && coverSource(path.basename(w.cover)) ? `<a href="/workbooks/${w.slug}/" class="card__cover"><img src="${w.cover}" alt="Cover of ${esc(w.title)}" width="800" height="1200" loading="lazy" decoding="async"></a>` : ``}`
+    ${w.cover && coverSource(path.basename(w.cover)) ? `<a href="/workbooks/${w.slug}/" class="card__cover"><img src="${w.cover}" alt="Cover of ${esc(w.title)}" width="800" height="1200" loading="lazy" decoding="async"></a>` : ``}
     <div class="row" style="gap:.4rem"><span class="chip chip--accent">${esc(t?.name || '')}</span>${w.format ? `<span class="chip">${esc(w.format.split(' on ')[0])}</span>` : ''}</div>
     <h3><a href="/workbooks/${w.slug}/">${esc(w.title)}</a></h3>
     <p class="muted" style="font-size:.95rem">${esc(w.hook)}</p>
