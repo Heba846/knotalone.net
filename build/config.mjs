@@ -40,9 +40,10 @@ export const site = {
   // affiliate disclosure appears. Empty = plain links, no disclosure.
   amazonTag: '',
 
-  // Editorial voice of the site. Deliberately NOT a person: the pen name used
-  // for the novels is kept separate from this site's identity (Heba's decision,
-  // Dec 2). Never add a person, credential or pen-name link here.
+  // Editorial voice of the site. Deliberately NOT a person: the site speaks as
+  // Knot Alone, and the novels' pen name is a separate byline that lives on its
+  // own page (/author/erena-jabrial/). The link between the two is intended
+  // (Heba's decision, Dec 6) — but keep this block the org voice, never a person.
   author: {
     name: 'Knot Alone',
     short:
