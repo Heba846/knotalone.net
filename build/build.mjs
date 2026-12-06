@@ -39,6 +39,8 @@ const COVER_ALIASES = {
   'moonwright-the-still-water.jpg': 'WhatsApp Image 2026-12-06 at 9.55.59 PM.jpeg',
   'moonwright-the-asking.jpg': 'WhatsApp Image 2026-12-06 at 9.56.00 PM.jpeg',
   'erena-jabrial.jpg': 'WhatsApp Image 2026-12-06 at 9.56.02 PM.jpeg',
+  'you-dont-need-the-text-back.jpg': 'WhatsApp Image 2026-12-06 at 11.15.37 PM.jpeg',
+  'how-to-get-over-someone-you-still-love.jpg': 'WhatsApp Image 2026-12-06 at 11.17.07 PM.jpeg',
 };
 /* Where the source bytes for a canonical cover name actually live right now. */
 const coverSource = (name) => {
