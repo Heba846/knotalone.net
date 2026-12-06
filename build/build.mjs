@@ -147,14 +147,33 @@ function videoGraph(a) {
   };
 }
 
-function freeRelated(f) {
+// Two articles that explain the mechanism behind each sheet. Kept as an
+// explicit map so the pairing is editorial rather than "most recent wins".
+const FREE_READS = {
+  'spiral-stopper': ['why-your-brain-replays-conversations', 'how-to-stop-overthinking-at-night'],
+  'brain-dump-3am': ['why-everything-feels-worse-at-night', 'why-your-brain-replays-conversations'],
+  'weekly-knot-planner': ['healing-is-a-shorter-spiral', 'organize-your-life-with-adhd'],
+  'needs-checklist': ['why-reassurance-stops-working', 'why-just-communicate-is-useless-advice'],
+  'do-i-text-them': ['how-long-to-get-over-someone', 'closure-is-something-you-write'],
+  'task-starter-cards': ['why-starting-is-the-hardest-part-adhd', 'why-you-procrastinate'],
+};
+
+function freeRelated(f, articles = []) {
   const t = topicOf(f.topic);
   if (!t) return '';
   const game = games.find((g) => g.topic === t.slug);
+  const reads = (FREE_READS[f.slug] || [])
+    .map((slug) => articles.find((a) => a.slug === slug))
+    .filter(Boolean);
+  const readLine = reads.length
+    ? ` The two pieces that explain it: ${reads
+        .map((a) => `<a href="/articles/${a.slug}/" style="color:var(--accent)">${esc(a.title)}</a>`)
+        .join(' and ')}.`
+    : '';
   return `<div class="card card--feature">
     <span class="eyebrow">Where this came from</span>
     <h3>The thinking behind the page</h3>
-    <p class="muted">This sheet is one page of a longer idea. If you want the mechanism underneath it, start on the <a href="/topics/${t.slug}/" style="color:var(--accent)">${esc(t.name.toLowerCase())} hub</a>${game ? `, or feel it happen in <a href="/games/${game.slug}/" style="color:var(--accent)">${esc(game.title)}</a>` : ''}.</p>
+    <p class="muted">This sheet is one page of a longer idea. If you want the mechanism underneath it, start on the <a href="/topics/${t.slug}/" style="color:var(--accent)">${esc(t.name.toLowerCase())} hub</a>${game ? `, or feel it happen in <a href="/games/${game.slug}/" style="color:var(--accent)">${esc(game.title)}</a>` : ''}.${readLine}</p>
   </div>`;
 }
 
@@ -847,7 +866,7 @@ async function buildWorkbooks() {
 
 /* ============================ free printables ============================ */
 
-async function buildFree() {
+async function buildFree(articles) {
   const body = `
   ${breadcrumbs([{ href: '/', label: 'Home' }, { href: '/free/', label: 'Free printables' }])}
   <section class="section section--tight">
@@ -924,7 +943,7 @@ async function buildFree() {
               ? '<p class="dim">Free on Gumroad — it asks for an email so the file can be sent to you.</p>'
               : '<p class="dim">This one is being finished right now — the Readers\' Line gets it first.</p>'}
         </div>
-        ${freeRelated(f)}
+        ${freeRelated(f, articles)}
         <div class="card card--feature">
           <h3>How to use it</h3>
           <p class="muted">Print it and put it where the problem actually happens — beside the bed, in the bag, on the fridge. A tool you have to go looking for is a tool you will not use at the moment you need it.</p>
@@ -1882,7 +1901,7 @@ async function main() {
   await buildArticles(articles);
   await buildTopics(articles);
   await buildWorkbooks();
-  await buildFree();
+  await buildFree(articles);
   await buildGames(articles);
   await buildVideos(articles);
   await buildNovels();
