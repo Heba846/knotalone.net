@@ -1305,7 +1305,7 @@ async function buildNovels() {
           ${n.forReaders ? `<p class="muted">For readers of: ${esc(n.forReaders)}</p>` : ''}
           <div class="callout ${n.adult ? 'callout--careful' : 'callout--try'}"><p class="callout__title">Heat level &amp; content</p><p>${esc(n.warning)}</p></div>
         </div></section>`
-      : `<section class="section section--tight"><div class="wrap">
+      : `<section class="section section--tight"><div class="wrap narrow">
           <div class="callout"><p class="callout__title">Description coming shortly</p><p>The full description for ${esc(n.title)} is being added. In the meantime the book itself is on Amazon, and the <a href="/readers-line/">Readers' Line</a> carries new releases first.</p></div>
         </div></section>`}
     <section class="section section--tight">
@@ -1758,7 +1758,7 @@ async function buildAuthor() {
   </section>
 
   <section class="section section--tight">
-    <div class="wrap narrow">
+    <div class="wrap">
       <div class="card card--feature stack">
         <div class="row" style="gap:.4rem"><span class="chip chip--accent">${esc(moonwrightSeries.status)}</span><span class="chip">Trilogy</span><span class="chip">Fantasy romance</span></div>
         <h2>${esc(moonwrightSeries.name)}</h2>
