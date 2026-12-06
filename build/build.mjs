@@ -7,7 +7,7 @@ import {
   layout, abs, icons, breadcrumbs, faqSection, saveButton, newsletterCard,
   breadcrumbGraph, faqGraph, ORG_ID, SITE_ID, authorRef,
 } from './templates.mjs';
-import { topics, workbooks, freebies, games, novels, kidsBooks, homeFaqs } from '../content/data.mjs';
+import { topics, workbooks, freebies, games, novels, kidsBooks, homeFaqs, moonwright, moonwrightSeries } from '../content/data.mjs';
 
 /* Amazon Associates: one switch in config tags every Amazon link and turns
    the disclosure on. Without a tag the site makes no affiliate claim. */
@@ -1734,9 +1734,22 @@ async function buildAuthor() {
   <section class="section section--tight">
     <div class="wrap narrow">
       <div class="card card--feature stack">
-        <div class="row" style="gap:.4rem"><span class="chip chip--accent">Coming soon</span><span class="chip">Trilogy</span></div>
-        <h2>The Moon Trilogy</h2>
-        <p class="muted">Three books, one arc. The covers, the blurb and the release dates go up on this page once they are final — nothing gets listed here before it is real.</p>
+        <div class="row" style="gap:.4rem"><span class="chip chip--accent">${esc(moonwrightSeries.status)}</span><span class="chip">Trilogy</span><span class="chip">Fantasy romance</span></div>
+        <h2>${esc(moonwrightSeries.name)}</h2>
+        <p class="muted">${esc(moonwrightSeries.sub.charAt(0).toUpperCase() + moonwrightSeries.sub.slice(1))}. Three books, one arc, by ${esc(moonwrightSeries.penName)} — not published yet. Blurbs, release dates and buy links go up here once they are final.</p>
+        <div class="grid grid--3">
+          ${moonwright.map((m) => `<div class="stack" style="gap:.5rem">
+            ${(() => {
+              const file = path.join(ROOT, 'src', 'assets', 'covers', path.basename(m.cover));
+              return existsSync(file)
+                ? `<img src="${m.cover}" alt="Cover of ${esc(m.title)}, ${esc(moonwrightSeries.name)} ${esc(m.position)} by ${esc(moonwrightSeries.penName)}" width="${m.coverW}" height="${m.coverH}" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;box-shadow:var(--shadow)">`
+                : '';
+            })()}
+            <p class="dim" style="letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;margin:0">${esc(moonwrightSeries.name)} · ${esc(m.position)}</p>
+            <h3 style="font-size:1.05rem;margin:0">${esc(m.title)}</h3>
+            <p class="dim" style="margin:0">Forthcoming</p>
+          </div>`).join('')}
+        </div>
       </div>
     </div>
   </section>
