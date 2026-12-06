@@ -87,6 +87,7 @@ export const workbooks = [
   },
   {
     slug: 'how-to-get-over-someone-you-still-love',
+    cover: '/assets/covers/how-to-get-over-someone-you-still-love.jpg',
 
     title: 'How to Get Over Someone You Still Love',
     sub: "30 days of practical steps for grief, self-worth and life after a separation you didn't choose",
@@ -104,6 +105,7 @@ export const workbooks = [
   },
   {
     slug: 'you-dont-need-the-text-back',
+    cover: '/assets/covers/you-dont-need-the-text-back.jpg',
 
     title: "You Don't Need the Text Back",
     sub: 'Practical exercises for relationship anxiety and building self-trust',
