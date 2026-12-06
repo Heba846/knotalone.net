@@ -425,6 +425,21 @@ export const novels = [
   },
 ];
 
+/* The Moonwright trilogy — covers in hand, nothing published yet.
+   No blurbs, prices or buy links until Heba sends them. */
+export const moonwrightSeries = {
+  name: 'The Moonwright',
+  sub: 'A slow-burn closed-door fantasy romance',
+  penName: 'Erena Jabrial',
+  status: 'Forthcoming',
+};
+
+export const moonwright = [
+  { slug: 'the-seam', title: 'The Seam', position: 'Book One', cover: '/assets/covers/moonwright-the-seam.jpg', coverW: 800, coverH: 1280 },
+  { slug: 'the-still-water', title: 'The Still Water', position: 'Book Two', cover: '/assets/covers/moonwright-the-still-water.jpg', coverW: 800, coverH: 1280 },
+  { slug: 'the-asking', title: 'The Asking', position: 'Book Three', cover: '/assets/covers/moonwright-the-asking.jpg', coverW: 800, coverH: 1280 },
+];
+
 export const kidsBooks = [
   {
     slug: 'my-brain-has-its-own-speed',
