@@ -400,7 +400,9 @@ export const novels = [
     forReaders: 'Readers of clean and closed-door mafia romance, forced marriage romance, and romantic suspense with a smart heroine.',
     warning: 'Closed-door — no explicit scenes. Adult romance all the same: it is a mafia story with violence, coercion and real danger in it. 18+.',
     buyKindle: 'https://www.amazon.com/dp/B0HPZSG98N',
-    buyPaperback: '',
+    buyPaperback: 'https://www.amazon.com/dp/B0HPZWMJ61',
+    coverW: 800,
+    coverH: 1279,
   },
   {
     slug: 'left-at-the-altar',
@@ -417,8 +419,9 @@ export const novels = [
     forReaders: 'Readers of closed-door second chance romance with a secret baby and a five-year lie.',
     warning: 'Closed-door romance — no explicit scenes.',
     buyKindle: 'https://www.amazon.com/dp/B0HRQNC6TK',
-    buyPaperback: '',
-    paperbackNote: 'The paperback is new and still in review.',
+    buyPaperback: 'https://www.amazon.com/dp/B0HRRGTK8T',
+    coverW: 900,
+    coverH: 1440,
   },
 ];
 
