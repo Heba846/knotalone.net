@@ -326,6 +326,7 @@ ${body}
           <h4>Read</h4>
           <ul>
             <li><a href="/novels/">Novels</a></li>
+            <li><a href="/author/erena-jabrial/">Erena Jabrial</a></li>
             <li><a href="/kids/">Kids books</a></li>
             <li><a href="/readers-line/">Readers' Line</a></li>
           </ul>
