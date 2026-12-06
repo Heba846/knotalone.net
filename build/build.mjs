@@ -17,6 +17,12 @@ for (const list of [workbooks, novels, kidsBooks]) {
   for (const item of list) for (const k of ['buy', 'buyKindle', 'buyPaperback']) if (item[k]) item[k] = tagAmazon(item[k]);
 }
 const byAuthor = (name) => (name === site.author.name ? authorRef() : { '@type': 'Person', name });
+const AUTHOR_PATH = '/author/erena-jabrial/';
+const AUTHOR_ID = abs(AUTHOR_PATH) + '#person';
+const PEN_NAME = novels[0]?.penName || 'Erena Jabrial';
+// Web3Forms access key for the contact form on the author page. It is a public
+// key (safe in client-side HTML) and it is what keeps the inbox address off the page.
+const CONTACT_KEY = '2b33ae0a-8409-4106-8d8b-9667dfc60821';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'dist');
@@ -98,10 +104,10 @@ function freebieRow(f) {
   </div>`;
 }
 
-function bookCover(title, by, tint = 'var(--rope)', cover = '') {
+function bookCover(title, by, tint = 'var(--rope)', cover = '', w = 800, h = 1200) {
   if (cover) {
     return `<div class="book__cover book__cover--art">
-      <img src="${cover}" alt="Cover of ${esc(title)} by ${esc(by)}" width="800" height="1200" loading="lazy" decoding="async">
+      <img src="${cover}" alt="Cover of ${esc(title)} by ${esc(by)}" width="${w}" height="${h}" loading="lazy" decoding="async">
     </div>`;
   }
   return `<div class="book__cover" style="--tile-tint:${tint}">
@@ -1177,14 +1183,15 @@ async function buildNovels() {
   <section class="section section--tight">
     <div class="wrap stack-lg">
       <div class="stack" style="max-width:58ch">
-        <span class="eyebrow">Novels · ${esc(novels[0]?.penName || '')}</span>
+        <span class="eyebrow">Novels · <a href="${AUTHOR_PATH}">${esc(PEN_NAME)}</a></span>
         <h1>The tropes work on you for a reason. Here they are, used on purpose.</h1>
         <p class="lede">Marriage of convenience. The runaway groom. The secret baby. Written by someone who spends the rest of the week explaining exactly why those hooks pull — and then pulls them anyway.</p>
         <p class="muted"><strong>Both are closed-door</strong> — no explicit scenes, a smart heroine and a guaranteed happy ending. Each page says where the book still earns its 18+.</p>
+          <p class="muted">Both are written as <a href="${AUTHOR_PATH}">${esc(PEN_NAME)}</a> — that page has the two books, the buy links and a way to write to her.</p>
       </div>
       <div class="grid grid--2">
         ${novels.map((n) => `<article class="card card--feature">
-          ${n.cover ? `<a href="/novels/${n.slug}/" class="card__cover"><img src="${n.cover}" alt="Cover of ${esc(n.title)}" width="800" height="1200" loading="lazy" decoding="async"></a>` : ''}
+          ${n.cover ? `<a href="/novels/${n.slug}/" class="card__cover"><img src="${n.cover}" alt="Cover of ${esc(n.title)} by ${esc(n.penName)}" width="${n.coverW || 800}" height="${n.coverH || 1200}" loading="lazy" decoding="async"></a>` : ''}
           <div class="row" style="gap:.4rem"><span class="chip chip--accent">${esc(n.status)}</span>${n.closedDoor ? '<span class="chip chip--calm">Closed-door</span>' : ''}${n.adult ? '<span class="chip">18+</span>' : ''}</div>
           <h3><a href="/novels/${n.slug}/">${esc(n.title)}</a></h3>
           <p class="muted">${esc(n.sub || '')} · by ${esc(n.penName)}</p>
@@ -1250,12 +1257,12 @@ async function buildNovels() {
     <section class="section section--tight">
       <div class="wrap">
         <div class="book">
-          ${bookCover(n.title, n.penName, 'var(--ache)', n.cover)}
+          ${bookCover(n.title, n.penName, 'var(--ache)', n.cover, n.coverW || 800, n.coverH || 1200)}
           <div class="stack">
             <div class="row" style="gap:.4rem"><span class="chip chip--accent">${esc(n.status)}</span><span class="chip">Romance</span>${n.closedDoor ? '<span class="chip chip--calm">Closed-door</span>' : ''}${n.adult ? '<span class="chip">18+</span>' : ''}</div>
             <h1>${esc(n.title)}</h1>
             <p class="lede">${esc(n.sub || '')}</p>
-            <p class="dim">by ${esc(n.penName)}</p>
+            <p class="dim">by <a href="${AUTHOR_PATH}">${esc(n.penName)}</a></p>
             ${n.hook ? `<p class="lede" style="font-family:var(--display);color:var(--fg)">${esc(n.hook)}</p>` : ''}
             ${n.tropes.length ? `<div class="trope-row">${n.tropes.map((x) => `<span class="chip">${esc(x)}</span>`).join('')}</div>` : ''}
             <div class="row">
@@ -1303,7 +1310,7 @@ async function buildNovels() {
           '@id': abs(`/novels/${n.slug}/`) + '#book',
           name: n.title,
           url: abs(`/novels/${n.slug}/`),
-          author: byAuthor(n.penName),
+          author: { '@type': 'Person', '@id': AUTHOR_ID, name: n.penName, url: abs(AUTHOR_PATH) },
           publisher: { '@id': ORG_ID },
           genre: ['Romance', 'Contemporary romance'],
           inLanguage: 'en',
@@ -1683,14 +1690,133 @@ async function buildStatic(articles) {
 /* ============================ author ============================ */
 
 async function buildAuthor() {
-  // the old author page is gone; keep the URL answering with a pointer to /about/
-  await emit('/author/erena-jabrial/', `<!doctype html><html lang="en"><head><meta charset="utf-8">
-<title>Moved | Knot Alone</title>
-<meta name="description" content="This page has moved to About Knot Alone.">
-<link rel="canonical" href="${abs('/about/')}">
-<meta http-equiv="refresh" content="0; url=/about/">
-<meta name="robots" content="noindex,follow"></head>
-<body><p>This page has moved to <a href="/about/">About Knot Alone</a>.</p></body></html>`, { index: false });
+  const trail = [
+    { href: '/', label: 'Home' },
+    { href: '/novels/', label: 'Novels' },
+    { href: AUTHOR_PATH, label: PEN_NAME },
+  ];
+
+  const blurbStart = (n) => {
+    const p = (n.blurb || '').split('\n\n')[0].trim();
+    if (p.length <= 240) return p;
+    const cut = p.slice(0, 240);
+    return cut.slice(0, cut.lastIndexOf(' ')) + '…';
+  };
+
+  const buyRow = (n) => `<div class="row">
+    ${n.buyKindle ? `<a class="btn btn--sm" href="${n.buyKindle}" target="_blank" rel="noopener sponsored">Kindle ${icons.arrow}</a>` : ''}
+    ${n.buyPaperback ? `<a class="btn btn--ghost btn--sm" href="${n.buyPaperback}" target="_blank" rel="noopener sponsored">Paperback ${icons.arrow}</a>` : ''}
+    <a class="btn btn--ghost btn--sm" href="/novels/${n.slug}/">The book page</a>
+  </div>`;
+
+  const body = `
+  ${breadcrumbs(trail)}
+  <section class="section section--tight">
+    <div class="wrap stack-lg">
+      <div class="stack" style="max-width:60ch">
+        <span class="eyebrow">Novels · author</span>
+        <h1>${esc(PEN_NAME)}</h1>
+        <p class="lede">${esc(PEN_NAME)} writes closed-door romance: the marriage of convenience, the runaway groom, the secret baby. A heroine who works things out for herself, and a guaranteed happy ending.</p>
+        <p class="muted">Two books are out now, on Kindle and in paperback. Both are 18+: closed-door, no explicit scenes, but the stories carry violence, coercion and real danger — each book page says where.</p>
+      </div>
+      <div class="grid grid--2">
+        ${novels.map((n) => `<article class="card card--feature">
+          ${n.cover ? `<a href="/novels/${n.slug}/" class="card__cover"><img src="${n.cover}" alt="Cover of ${esc(n.title)} by ${esc(n.penName)}" width="${n.coverW || 800}" height="${n.coverH || 1200}" loading="lazy" decoding="async"></a>` : ''}
+          <h2 style="font-size:1.3rem"><a href="/novels/${n.slug}/">${esc(n.title)}</a></h2>
+          <p class="muted">${esc(n.sub || '')}</p>
+          ${n.blurb ? `<p class="muted">${esc(blurbStart(n))}</p>` : ''}
+          ${buyRow(n)}
+        </article>`).join('')}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap narrow">
+      <div class="card card--feature stack">
+        <div class="row" style="gap:.4rem"><span class="chip chip--accent">Coming soon</span><span class="chip">Trilogy</span></div>
+        <h2>The Moon Trilogy</h2>
+        <p class="muted">Three books, one arc. The covers, the blurb and the release dates go up on this page once they are final — nothing gets listed here before it is real.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="write">
+    <div class="wrap narrow stack-lg">
+      <div class="stack" style="max-width:56ch">
+        <span class="eyebrow">Contact</span>
+        <h2>Write to ${esc(PEN_NAME)}</h2>
+        <p class="muted">Reader notes, review requests, rights and press all go to the same inbox. Use the form — it lands in the author's inbox directly, and there is no address to copy out of this page.</p>
+      </div>
+      <div class="callout callout--try" id="sent-note" hidden>
+        <p class="callout__title">Sent</p>
+        <p>Thank you — the message is on its way. Replies usually take a few days.</p>
+      </div>
+      <form class="stack" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="${CONTACT_KEY}">
+        <input type="hidden" name="subject" value="Erena Jabrial author page — new message">
+        <input type="hidden" name="from_name" value="Knot Alone — Erena Jabrial page">
+        <input type="hidden" name="redirect" value="${abs(AUTHOR_PATH)}?sent=1">
+        <div class="form-row">
+          <div class="field">
+            <label for="contact-name">Your name</label>
+            <input id="contact-name" name="name" type="text" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="contact-email">Your email</label>
+            <input id="contact-email" name="email" type="email" required autocomplete="email">
+          </div>
+        </div>
+        <div class="field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="6" required></textarea>
+        </div>
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+        <p><button class="btn" type="submit">Send ${icons.arrow}</button></p>
+        <p class="dim">Only what you type here is sent: your name, your email and the message. Nothing else is collected, and the address is never published on this page.</p>
+      </form>
+    </div>
+  </section>`;
+
+  await emit(AUTHOR_PATH, layout({
+    title: `${PEN_NAME} — romance author | Knot Alone`,
+    description: `${PEN_NAME} writes closed-door romance: Married to the Don to Keep Me Silent and Left at the Altar, out now on Kindle and in paperback.`,
+    path: AUTHOR_PATH,
+    body,
+    graph: [
+      breadcrumbGraph(trail),
+      {
+        '@type': 'Person',
+        '@id': AUTHOR_ID,
+        name: PEN_NAME,
+        url: abs(AUTHOR_PATH),
+        jobTitle: 'Author',
+        description: `${PEN_NAME} writes closed-door romance novels.`,
+        knowsAbout: ['Romance fiction', 'Closed-door romance', 'Second chance romance', 'Mafia romance'],
+        ...(novels.length
+          ? {
+              subjectOf: novels.map((n) => ({
+                '@type': 'Book',
+                '@id': abs(`/novels/${n.slug}/`) + '#book',
+                name: n.title,
+                url: abs(`/novels/${n.slug}/`),
+                ...(n.cover ? { image: abs(n.cover) } : {}),
+              })),
+            }
+          : {}),
+      },
+      {
+        '@type': 'ProfilePage',
+        '@id': abs(AUTHOR_PATH) + '#page',
+        url: abs(AUTHOR_PATH),
+        name: `${PEN_NAME} — author`,
+        isPartOf: { '@id': SITE_ID },
+        about: { '@id': AUTHOR_ID },
+        mainEntity: { '@id': AUTHOR_ID },
+      },
+    ],
+    pageScript: `<script>try{if(/[?&]sent=1/.test(location.search)){var n=document.getElementById('sent-note');if(n){n.hidden=false;n.scrollIntoView({block:'center'});}}}catch(e){}</script>`,
+  }), { priority: 0.8, changefreq: 'monthly' });
 }
 
 /* ============================ /start/ ============================
@@ -1840,6 +1966,7 @@ ${workbooks.map((w) => `- [${w.title}](${abs(`/workbooks/${w.slug}/`)}) — ${w.
 
 ## Books
 ${novels.map((n) => `- [${n.title}](${abs(`/novels/${n.slug}/`)}) — romance novel by ${n.penName}`).join('\n')}
+- [${PEN_NAME}, author page](${abs(AUTHOR_PATH)}) — the romance pen name: both novels, Kindle and paperback links, and a contact form.
 ${kidsBooks.map((k) => `- [${k.title}](${abs(`/kids/${k.slug}/`)}) — children's book, ages ${k.ages}: ${k.sub}`).join('\n')}
 
 ## Citation note
