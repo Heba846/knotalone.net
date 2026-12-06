@@ -1763,7 +1763,7 @@ async function buildAuthor() {
         <div class="row" style="gap:.4rem"><span class="chip chip--accent">${esc(moonwrightSeries.status)}</span><span class="chip">Trilogy</span><span class="chip">Fantasy romance</span></div>
         <h2>${esc(moonwrightSeries.name)}</h2>
         <p class="muted">${esc(moonwrightSeries.sub.charAt(0).toUpperCase() + moonwrightSeries.sub.slice(1))}. Three books, one arc, by ${esc(moonwrightSeries.penName)} — not published yet. Blurbs, release dates and buy links go up here once they are final.</p>
-        <div class="grid grid--3">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.2rem;align-items:start">
           ${moonwright.map((m) => `<div class="stack" style="gap:.5rem">
             ${(() => {
               return Boolean(coverSource(path.basename(m.cover)))
