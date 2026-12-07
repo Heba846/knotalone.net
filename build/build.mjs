@@ -2052,8 +2052,7 @@ async function buildAssets() {
     const from = path.join(OUT, 'assets', 'covers', uploaded);
     if (!existsSync(from)) continue;
     const to = path.join(OUT, 'assets', 'covers', clean);
-    await rm(to, { force: true });
-    await rename(from, to);
+    await cp(from, to, { force: true });
   }
 
   const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
