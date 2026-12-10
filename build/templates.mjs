@@ -42,7 +42,13 @@ export function clampTitle(t, max = 62) {
   if (t.length <= max) return t;
   const cut = t.slice(0, max);
   const i = cut.lastIndexOf(' ');
-  return (i > max * 0.6 ? cut.slice(0, i) : cut).replace(/[\s—–,:;.]+$/, '') + '…';
+  let out = (i > max * 0.6 ? cut.slice(0, i) : cut).replace(/[\s—–,:;.]+$/, '');
+  /* Never end a clamped title on a connector: "…a system that survives a…"
+     reads as broken in a search result. Drop trailing stop words, then any
+     punctuation they leave behind, and keep at least 20 characters. */
+  const STOP = /\s+(a|an|the|and|or|of|to|for|with|that|your|you|in|on|at|by|from|as|is|it|into|about|when|where|which|who|why|how|what)$/i;
+  while (out.length > 20 && STOP.test(out)) out = out.replace(STOP, '').replace(/[\s—–,:;.]+$/, '');
+  return out + '…';
 }
 export function clampDesc(d, max = 158) {
   d = String(d).replace(/\s+/g, ' ').trim();
