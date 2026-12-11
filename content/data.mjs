@@ -8,6 +8,8 @@
 export const topics = [
   {
     slug: 'overthinking',
+    metaDescription:
+      'Why one sentence replays for three days, why it gets worse at night, and what actually interrupts the loop. Guides and free tools.',
     name: 'Overthinking',
     tint: 'var(--rope)',
     question: 'Why do I replay one sentence for three days?',
@@ -17,6 +19,8 @@ export const topics = [
   },
   {
     slug: 'attachment',
+    metaDescription:
+      'Reassurance soothes the feeling, not the prediction. Guides on anxious-avoidant pairs, push-pull, and why reassurance stops working.',
     name: 'Attachment',
     tint: 'var(--ache)',
     question: 'Why do I need reassurance I already got?',
@@ -26,6 +30,8 @@ export const topics = [
   },
   {
     slug: 'breakups',
+    metaDescription:
+      'A breakup is a nervous-system event, not only a sad story. Guides and free tools for withdrawal, closure and the first six weeks.',
     name: 'Breakups',
     tint: 'var(--violet)',
     question: 'Why does missing them feel like withdrawal?',
@@ -35,6 +41,8 @@ export const topics = [
   },
   {
     slug: 'adhd',
+    metaDescription:
+      'ADHD is a different relationship with interest, urgency and time. Guides, free printables and workbooks on focus, starting and organizing.',
     name: 'ADHD',
     tint: 'var(--calm)',
     metaTitle: 'ADHD organization, focus and time: guides, tools, printables',
@@ -45,6 +53,8 @@ export const topics = [
   },
   {
     slug: 'healing',
+    metaDescription:
+      'Healing shows up as a shorter spiral, not as no spiral. Guides and tools on coming back faster, and on what progress actually looks like.',
     name: 'Healing',
     tint: 'var(--rope)',
     question: 'Why does healing feel like going backwards?',
