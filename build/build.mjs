@@ -715,7 +715,7 @@ async function buildTopics(articles) {
 
     await emit(`/topics/${t.slug}/`, layout({
       title: t.metaTitle || `${t.name} — ${t.question} | Knot Alone`,
-      description: `${t.answer} ${t.intro}`.slice(0, 300),
+      description: t.metaDescription || `${t.answer} ${t.intro}`.slice(0, 300),
       path: `/topics/${t.slug}/`,
       body,
       graph: [
