@@ -54,7 +54,12 @@ export function clampDesc(d, max = 158) {
   d = String(d).replace(/\s+/g, ' ').trim();
   if (d.length <= max) return d;
   const cut = d.slice(0, max - 1);
-  const i = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf(' '));
+  /* Prefer ending on a whole sentence so the snippet reads as a sentence
+     rather than a fragment: use the last full stop that still leaves most of
+     the space used, then fall back to a word boundary. */
+  const s = cut.lastIndexOf('. ');
+  if (s > max * 0.62) return cut.slice(0, s + 1);
+  const i = cut.lastIndexOf(' ');
   return cut.slice(0, i > max * 0.55 ? i : cut.length).replace(/[\s—–,:;]+$/, '') + '…';
 }
 
