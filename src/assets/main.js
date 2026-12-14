@@ -328,7 +328,7 @@
         <div class="callout callout--try"><p class="callout__title">When the loop comes back tonight</p><p>Say the verdict out loud, then the one fact. Two sentences. That's it. Repetition is the point, not intensity.</p></div>
         <p class="row">
           <button class="btn" data-rp-burn>Let it go ✶</button>
-          <a class="btn btn--ghost btn--sm" href="/workbooks/overthinking-reset/">The Overthinking Reset workbook</a>
+          <a class="btn btn--ghost btn--sm" href="/workbooks/">All the workbooks</a>
         </p>
         <p class="dim">Nothing you typed was sent anywhere. Closing this page erases it.</p>
       </div>`;
@@ -411,7 +411,7 @@
         <p>That gap has a name: <strong>switch cost</strong>. Every change of rule makes your brain drop one set of instructions and load another, and the reload is not free. Nearly everyone slows down here — it is how attention is built.</p>
         <div class="callout callout--science"><p class="callout__title">Why this matters if you have ADHD</p><p>Your day is round 2, all day: a notification, a half-finished tab, someone's question, back to the thing. The tiredness isn't laziness or low effort — it's paying the reload fee hundreds of times. Which is also the good news: you can design the fee down by batching similar work and closing the loops that keep calling you back.</p></div>
         <p class="row">
-          <a class="btn btn--sm" href="/workbooks/adhd-day-designer/">The ADHD Day Designer</a>
+          <a class="btn btn--sm" href="/workbooks/">All the workbooks</a>
           <a class="btn btn--ghost btn--sm" href="/articles/why-starting-is-the-hardest-part-adhd/">Why starting is the hardest part</a>
           <button class="btn btn--ghost btn--sm" data-sw-restart>Run it again</button>
         </p>
