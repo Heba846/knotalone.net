@@ -29,6 +29,8 @@ jobs:
           node-version: 22
       - name: Build site
         run: node build/build.mjs
+      - name: Legacy redirect pages
+        run: node build/redirects.mjs
       - name: Check output (links, meta, JSON-LD)
         run: node build/check.mjs
       - uses: actions/configure-pages@v5
