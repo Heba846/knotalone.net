@@ -496,6 +496,7 @@ async function loadArticles() {
       sources: parseSources(data),
       readingTime: readingTime(html),
       dateLabel: new Date(data.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }),
+      updatedLabel: data.updated ? new Date(data.updated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '',
     });
   }
   return list.sort((a, b) => (a.date < b.date ? 1 : -1));
@@ -615,7 +616,7 @@ async function buildArticles(articles) {
           <h1>${esc(a.title)}</h1>
           <p class="lede">${esc(a.summary)}</p>
           <div class="row dim" style="gap:.8rem">
-            <span>By ${a.byline ? esc(a.byline) : esc(site.author.name)}</span><span>·</span><span>${a.readingTime} min read</span><span>·</span><span>Updated ${esc(a.dateLabel)}</span>
+            <span>By ${a.byline ? esc(a.byline) : esc(site.author.name)}</span><span>·</span><span>${a.readingTime} min read</span><span>·</span><span>${a.updatedLabel && a.updatedLabel !== a.dateLabel ? `Updated ${esc(a.updatedLabel)}` : `Published ${esc(a.dateLabel)}`}</span>
             ${saveButton('article:' + a.slug, 'Save')}
           </div>
         </header>
