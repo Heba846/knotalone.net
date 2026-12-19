@@ -61,7 +61,7 @@ Three questions, answered honestly, usually settle it.
 
 ## What the insurance buys
 
-Here is the part that matters, and it comes from the same model. Safety behaviours prevent you from finding out what your fear predicted. You explain at length because you expect to be misread, blamed or doubted. Because you explained at length, the conversation that follows is the conversation about the long explanation, not the test of whether the short one would have been fine. The fear never gets corrected by evidence, which is why it can survive years of interactions that actually went well.
+Here is the part that matters, and it comes from the same model. Safety behaviours prevent you from finding out what your fear predicted. You explain at length because you expect to be misread, blamed or doubted. Because you explained at length, the conversation that follows is the conversation about the long explanation, not the test of whether the short one would have been fine. The fear never gets corrected by evidence, which is why it can survive years of interactions that actually went well. The same mechanism explains why asking for reassurance never settles it for long: [why reassurance stops working](/articles/why-reassurance-stops-working/).
 
 The model is blunt about the result: anxiety in social situations stays unchanged despite repeated and often-successful social encounters, because the successful encounters were run with the safety behaviour switched on.
 
