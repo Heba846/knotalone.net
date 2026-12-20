@@ -91,4 +91,6 @@ You are not too polite, and you are not broken. You learned, young and well, how
 
 That skill is real and it made you easy to be around. It is also why people underestimate you, and why you are tired in a way that is hard to explain.
 
+If the same reflex comes out as too many sentences rather than an apology, that is the other face of it: [why you over-explain everything](/articles/why-you-over-explain-everything/).
+
 You are allowed to be in the room. You do not need to apologise for the shape you take up in it.
