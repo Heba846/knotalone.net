@@ -2,7 +2,7 @@
 title: Why you over-explain everything, and how to stop
 slug: why-you-over-explain-everything
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-19
 summary: The extra sentences are not one habit. Sometimes the sentence simply does not stop, and sometimes the extra words are insurance against being misread. They look the same on the page and they need different fixes.
 answer: Over-explaining usually runs on one of two engines. With ADHD, talking excessively and interrupting others are listed as symptoms, so an answer keeps going after the useful part has ended. With anxiety, extra detail works as a safety behaviour, something done to lower the risk of being judged, and it stops you from finding out that the short version would have been accepted.
 tags: [adhd, overthinking]

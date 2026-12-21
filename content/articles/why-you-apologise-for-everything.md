@@ -2,7 +2,7 @@
 title: Why you apologise for things that aren't your fault
 slug: why-you-apologise-for-everything
 date: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-19
 summary: Someone bumps into you and you say sorry. It is not politeness and it is not low self-esteem exactly — it is a reflex that once kept a room calm, still running in rooms that no longer need it.
 answer: Over-apologising is usually a learned safety behaviour: apologising pre-empts anger, closes tension fast and keeps you in the role of the person who is no trouble. It persists because it works in the moment, while quietly teaching you that your presence needs excusing.
 tags: [attachment, healing]
