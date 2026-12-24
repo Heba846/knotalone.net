@@ -2,7 +2,7 @@
 title: Why you over-explain everything, and how to stop
 slug: why-you-over-explain-everything
 date: 2026-12-17
-updated: 2026-12-19
+updated: 2026-12-24
 summary: The extra sentences are not one habit. Sometimes the sentence simply does not stop, and sometimes the extra words are insurance against being misread. They look the same on the page and they need different fixes.
 answer: Over-explaining usually runs on one of two engines. With ADHD, talking excessively and interrupting others are listed as symptoms, so an answer keeps going after the useful part has ended. With anxiety, extra detail works as a safety behaviour, something done to lower the risk of being judged, and it stops you from finding out that the short version would have been accepted.
 tags: [adhd, overthinking]
@@ -102,3 +102,5 @@ The distinction is not length. It is who the explanation is for. An explanation 
 The people who read your short messages are not comparing them to the long version you deleted. There is no long version in their inbox. There is one message, and it is either clear or it is not.
 
 So the practice is small and unglamorous: send the answer, keep the reason, lose the insurance. Then let the reply be the evidence, instead of the fear.
+
+If the message you are avoiding is not the long one but the late one, that is a different problem with a different fix: [why you can't reply to messages](/articles/why-you-cant-reply-to-messages/).
