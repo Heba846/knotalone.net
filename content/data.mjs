@@ -45,7 +45,6 @@ export const topics = [
       'ADHD is a different relationship with interest, urgency and time. Guides, free printables and workbooks on focus, starting and organizing.',
     name: 'ADHD',
     tint: 'var(--calm)',
-    metaTitle: 'ADHD organization, focus and time: guides, tools, printables',
     question: 'Why can I do the hard thing but not the easy one?',
     answer: 'Because the system runs on interest and urgency, not on importance.',
     intro:
