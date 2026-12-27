@@ -2,7 +2,7 @@
 title: Why you can't reply to messages (the wait makes it worse)
 slug: why-you-cant-reply-to-messages
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 summary: The message did not get harder. The reply did. Every day you leave it, the answer has to carry one more thing, and that is the part that makes it impossible to open.
 answer: You are not avoiding a message, you are avoiding a reply that has grown. Each day of silence adds a line the answer now has to contain, usually an apology or an explanation, so the same two-line message needs a paragraph a week later. The way out is to stop the growth first, with one plain line, and to give the reply a time instead of a resolution.
 tags: [adhd, overthinking]
@@ -88,3 +88,5 @@ This piece is about the other ones. The friend who asked how you were. The colle
 The debt is imaginary. It exists only while the message is unopened, and it grows because you are not looking at it. The moment you open it, it becomes a normal message with a normal question in it, and the paragraph you were dreading turns out to be one sentence: "Sorry, this got away from me. Thursday works."
 
 The person on the other end is not keeping a ledger. They are waiting for an answer, and they will take it late.
+
+If the pattern is bigger than this one message — reading tone into every delayed reply, needing reassurance and then not trusting it — the exercises in [You Don't Need the Text Back](/workbooks/you-dont-need-the-text-back/) are written for exactly that.
