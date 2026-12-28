@@ -2,7 +2,7 @@
 title: Why you can't say no (even when you want to)
 slug: why-you-cant-say-no
 date: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-28
 summary: The "yes" is out of your mouth before you have decided anything. Then comes the resentment, the overbooked week and the guilt for feeling resentful. Here is what is running underneath, and how to build a no that does not cost you a night's sleep.
 answer: You can't say no because, somewhere along the way, saying yes became a way to stay safe. Agreeing keeps the other person pleased, avoids conflict and protects your place in the relationship, so your brain fires the yes before you have weighed the request. It is a learned protection habit, not a personality flaw, and it can be unlearned in small steps.
 tags: [attachment, healing]
@@ -60,6 +60,8 @@ You cannot out-think a reflex in the moment. So do not answer in the moment.
 ### 2. Make the no short
 
 Long explanations feel kinder, but they invite negotiation. Every reason you give is something the other person can solve. *"I can't take that on this week"* is complete, and it is not rude.
+
+If the long explanation is the part you recognise, that reflex has its own piece: [why you over-explain everything](/articles/why-you-over-explain-everything/).
 
 ### 3. Start where the stakes are low
 
