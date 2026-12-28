@@ -2,7 +2,7 @@
 title: Why reassurance stops working after twenty minutes
 slug: why-reassurance-stops-working
 date: 2026-10-14
-updated: 2026-11-14
+updated: 2026-12-28
 summary: You asked. They answered. You believed it for twenty minutes. Here is why reassurance soothes the feeling but never touches the prediction underneath it — and what to ask for instead.
 answer: Reassurance works on the feeling, not on the prediction that produced it. The prediction — that closeness ends in leaving — was learned over years and cannot be overwritten by a sentence, so the relief fades fast and the need returns.
 tags: [attachment, overthinking]
@@ -14,6 +14,9 @@ faq3_q: How do I stop seeking reassurance?
 faq3_a: Replace one check with one statement. Instead of "are you sure you still want this?", say "I noticed you went quiet and it made me nervous." Then let the answer stand without re-asking for an hour. The goal is not to need nothing; it is to ask once and let the evidence land.
 faq4_q: Can anxious attachment change?
 faq4_a: Yes. Attachment patterns are learned predictions, and predictions update with repeated new evidence — including from relationships, friendships and therapy. It is slow, unglamorous work measured in months, not a switch that flips, and the first sign of change is usually that the panic gets shorter rather than disappearing.
+source1: Salkovskis, P. M. (1991). The importance of behaviour in the maintenance of anxiety and panic: A cognitive account. Behavioural Psychotherapy, 19(1), 6-19. | https://doi.org/10.1017/S0141347300011472
+source2: Kobori, O. & Salkovskis, P. M. (2012). Patterns of reassurance seeking and reassurance-related behaviours in OCD and anxiety disorders. Behavioural and Cognitive Psychotherapy, 41(1), 1-23. | https://doi.org/10.1017/S1352465812000665
+source3: Starr, L. R. & Davila, J. (2008). Excessive reassurance seeking, depression, and interpersonal rejection: A meta-analytic review. Journal of Abnormal Psychology, 117(4), 762-775. | https://doi.org/10.1037/a0013866
 ---
 
 You asked if everything was okay. They said yes, warmly, with eye contact. You felt the relief arrive in your chest like a dropped weight.
@@ -35,6 +38,8 @@ A sentence cannot outvote thousands of data points. So when your partner says *"
 
 The alarm is what you feel. The forecast is what keeps generating alarms. Which is why the relief has a shelf life, and why the next hour can produce the identical fear in a slightly different costume.
 
+Clinically this is called a safety behaviour. The check is made to prevent something bad, so when nothing bad happens it never counts as evidence that the fear was wrong — which is why safety behaviours are thought to keep anxiety going rather than settle it.
+
 ::: science Why this is not a willpower problem
 Attachment research starting with Bowlby and Ainsworth, and extended into adult relationships from the late 1980s onward, keeps finding the same shape: early experiences of availability become internal expectations that run automatically in later relationships. Automatic is the key word. You do not choose a prediction any more than you choose to flinch.
 :::
@@ -54,6 +59,8 @@ Tests feel safer because they do not expose the need. If you never ask plainly, 
 But tests are unreadable from outside. Your partner is not experiencing a request for reassurance — they are experiencing being graded on a rubric nobody showed them. The usual response is defensiveness or withdrawal, which your forecast then logs as **confirmed**.
 
 That is the loop. Not because anyone is cruel. Because the request never made it out in a form that could be answered.
+
+The research on this is blunt. A meta-analysis of 38 studies found excessive reassurance seeking goes with depression at about r = .32, and a second meta-analysis of 16 studies found a smaller but real link with being rejected, r = .14. The effect on the other person is modest. The effect on you is not.
 
 ## Why the 2am text happens
 
