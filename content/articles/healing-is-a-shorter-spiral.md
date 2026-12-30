@@ -2,7 +2,7 @@
 title: Healing is a shorter spiral, not a straight line
 slug: healing-is-a-shorter-spiral
 date: 2026-11-08
-updated: 2026-11-14
+updated: 2026-12-30
 summary: The old feeling came back, so you decided the work did not take. Here is the actual measure of progress — and why "I thought I was past this" is the most misleading sentence in recovery.
 answer: Progress does not show up as the absence of the old feeling. It shows up as a shorter spiral — the feeling arrives, you recognise it faster, and you come back sooner. Measure the length of the dip, not whether it happened.
 tags: [healing, overthinking]
@@ -13,7 +13,9 @@ faq2_a: That the shape is a downward trend with spikes, not a clean descent. Goo
 faq3_q: How do I know if I am actually making progress?
 faq3_a: Three measures beat "do I feel better": how long the dip lasts, how fast you recognise what is happening, and what you do during it. If a spiral that used to cost five days now costs an evening, and you reach for a tool instead of a person or a bottle, that is progress even when the feeling is identical.
 faq4_q: Is it normal to relapse emotionally after months of being fine?
-faq4_a: Yes, and it is not a relapse in any meaningful sense. Memory and emotion are reconstructive — old material gets reactivated by cues you often cannot identify. One bad week after four good months is a spike in a downward trend, not a return to the start.
+faq4_a: Yes, and it is not a relapse in any meaningful sense. What you learned does not replace what came before it, so the old reaction can still be pulled forward by cues you often cannot identify. One bad week after four good months is a spike in a downward trend, not a return to the start.
+source1: Fredrickson, B. L. & Kahneman, D. (1993). Duration neglect in retrospective evaluations of affective episodes. Journal of Personality and Social Psychology, 65(1), 45-55. | https://doi.org/10.1037/0022-3514.65.1.45
+source2: Bouton, M. E. (2002). Context, ambiguity, and unlearning: Sources of relapse after behavioral extinction. Biological Psychiatry, 52(10), 976-986. | https://doi.org/10.1016/S0006-3223(02)01546-9
 ---
 
 Four good months. Then one Tuesday you hear eleven seconds of a song in a pharmacy and you are flat on the floor of it again, and the first thought is not *this is hard* — it is:
@@ -36,8 +38,10 @@ It does not report the data that actually matters:
 
 The state was the same. The spiral was a fraction of the size. But you only remember the state, because the state is what you felt — duration is something you have to deliberately measure.
 
+This is not a personal failing of your memory. Fredrickson and Kahneman found that when people judge a past emotional episode, how long it lasted barely registers: the overall judgement is built from snapshots of how bad it got, as if duration did not matter. The part of you that sums up an episode was never counting the hours. That is exactly why the hours have to be written down.
+
 ::: science Why the old feeling can come back intact
-Emotional memory is reconstructive, not archival. Material that has been processed can still be reactivated by a cue — a smell, a song, a date, plain exhaustion — and when it reactivates it can arrive with much of its original intensity. Reactivation is not regression. It means the memory exists, which it always will.
+What you learn later does not erase what was learned first. Research on extinction — the fading of a learned emotional response — describes the calmer, newer learning as stored alongside the original rather than replacing it. That is why the old response can return: with time, in a different place, or after a stretch of stress, even while the calmer version is still there. A cue can pull it forward — a smell, a song, a date, plain exhaustion. Reactivation is not regression. It means the memory exists, which it always will.
 :::
 
 ## What progress actually looks like from the inside
@@ -68,7 +72,7 @@ How fast did you know what was happening? *"Oh — this is the replay loop."* La
 ### 3. What you did inside it
 Did you use a tool, call someone, go outside, write the three lines? Or did you text them, drink it, scroll until 4am?
 
-Behaviour inside the dip changes long before feelings do. It is also the only one of the three you directly control.
+Behaviour inside the dip is the only one of the three you directly control, and it is usually the first to move.
 
 ## The second arrow
 
