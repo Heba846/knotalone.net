@@ -2,7 +2,7 @@
 title: How to stop overthinking at night — 7 things that actually work
 slug: how-to-stop-overthinking-at-night
 date: 2026-11-12
-updated: 2026-11-14
+updated: 2026-12-30
 summary: Not "clear your mind". Seven specific moves that work on the mechanism keeping you awake — a worry window, the three-line dump, the bed rule, and what to do when it is 3am and nothing has worked.
 answer: You stop overthinking at night by giving the loop an outlet earlier in the day, closing open loops on paper, and getting out of bed if you have been awake more than about twenty minutes — not by trying to clear your mind, which reliably makes it louder.
 tags: [overthinking, healing]
@@ -14,6 +14,11 @@ faq3_q: Should I get out of bed if I can't sleep?
 faq3_a: Yes, if you have been lying awake roughly twenty minutes or more. Staying in bed awake and frustrated teaches your brain that bed is where thinking happens. Get up, go somewhere dim and boring, do something undemanding, and come back when you feel sleepy. This is a standard part of insomnia treatment and it is more effective than lying there trying harder.
 faq4_q: What is a worry window?
 faq4_a: A fixed ten to fifteen minutes earlier in the day, at the same time daily, when you deliberately write out everything you are worried about. It gives the loop a guaranteed slot, so when it arrives at midnight you can reschedule it rather than fight it. It is used in worry and insomnia treatment because a bid for attention that has a future appointment stops fighting for this one.
+source1: Abramowitz, J. S., Tolin, D. F. & Street, G. P. (2001). Paradoxical effects of thought suppression: A meta-analysis of controlled studies. Clinical Psychology Review, 21(5), 683-703. | https://doi.org/10.1016/S0272-7358(00)00057-X
+source2: Lieberman, M. D. et al. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421-428. | https://doi.org/10.1111/j.1467-9280.2007.01916.x
+source3: Krzikalla, C. et al. (2024). Worry postponement from the metacognitive perspective: A randomized waitlist-controlled trial. Clinical Psychology in Europe, 6, e12741. | https://doi.org/10.32872/cpe.12741
+source4: McCarrick, D., Prestwich, A., Ferguson, E. & O'Connor, D. B. (2025). Effects of worry postponement on daily worry and sleep: A randomised controlled trial. Psychology & Health, 1-21. | https://doi.org/10.1080/08870446.2025.2590072
+source5: Qaseem, A. et al. (2016). Management of chronic insomnia disorder in adults: A clinical practice guideline from the American College of Physicians. Annals of Internal Medicine, 165(2), 125-133. | https://doi.org/10.7326/M15-2175
 ---
 
 It is 1am. You have an early start. You have been lying here long enough that the time itself is now one of the things you are anxious about.
@@ -30,7 +35,9 @@ Pick ten to fifteen minutes, same time every day — early evening works well. T
 
 Then, at 1am, when it shows up, you are not fighting it. You are rescheduling it: *not now — 6pm tomorrow, like always.*
 
-It sounds far too simple. It is standard practice in worry and insomnia treatment for one reason: a loop that is bidding for attention will accept a guaranteed future slot. One that has no outlet at all has to fight for every slot, and 1am is when it finally wins.
+It sounds far too simple. It is a standard piece of worry treatment, and the reason is the same one that makes any appointment work: a loop that is bidding for attention will accept a guaranteed future slot. One that has no outlet at all has to fight for every slot, and 1am is when it finally wins.
+
+Worth knowing what the evidence does and does not say. A trial in people with generalised anxiety found that postponing worry to a set time reduced worry, with the effect still there a month later. But the direct test on sleep is less flattering: a 2025 randomised trial found that postponing with a specific written plan cut daily worry time by around fifteen minutes, and did not improve sleep at all. So use it as a way to take the loop off the middle of the night, not as a cure for insomnia.
 
 ## 2. Write three lines, not three pages
 
@@ -42,11 +49,11 @@ If it is already 1am and no window happened, do the compressed version. On your 
 
 Three lines. Then phone face down.
 
-Putting feelings into specific words takes heat out of them — vague distress is far harder for your brain to put down than a named fear. And the counter-fact matters because the loop is a court case with only a prosecutor; one piece of defence evidence changes the proceedings more than another hour of argument.
+Putting feelings into specific words takes heat out of them — vague distress is far harder for your brain to put down than a named fear. Brain imaging work on this found that naming an emotion reduced activity in the amygdala, the alarm part of the response, compared with other ways of processing the same images. And the counter-fact matters because the loop is a court case with only a prosecutor; one piece of defence evidence changes the proceedings more than another hour of argument.
 
 ## 3. Stop trying not to think
 
-Thought suppression tends to backfire: in classic experiments, people told not to think of something thought of it more, both while suppressing and afterwards. Pushing a thought away requires checking whether it has gone — and the checking keeps it alive.
+Thought suppression tends to backfire. A meta-analysis of controlled studies found a small to moderate rebound effect — telling yourself not to think about something tends to increase how often it comes back, depending on the thought and how it is measured. Pushing a thought away requires checking whether it has gone, and the checking keeps it alive.
 
 So do not aim for an empty mind. Aim for an **occupied** one.
 
@@ -58,7 +65,7 @@ If you have been awake roughly twenty minutes or more: **get up.**
 
 Not onto your phone, not into bright light. Somewhere dim and dull — a chair, the kitchen table. Read something undemanding. Come back when you actually feel sleepy.
 
-Lying in bed awake, frustrated, for two hours teaches your brain an association: *bed is where we lie awake and think.* Breaking that association is one of the most reliable parts of insomnia treatment, and it is the opposite of what willpower tells you to do.
+Lying in bed awake, frustrated, for two hours teaches your brain an association: *bed is where we lie awake and think.* Breaking that association is a core part of cognitive behavioural therapy for insomnia, which the American College of Physicians recommends as the first treatment for chronic insomnia in adults rather than medication. It is also the opposite of what willpower tells you to do.
 
 Yes, you will be more tired tomorrow. You are trading one night to stop building a habit that costs you a hundred.
 
@@ -93,7 +100,7 @@ If you do nothing else: three lines on your phone — scene, verdict, one fact a
 
 ## When it is not a loop
 
-Chronic insomnia, panic at night, nightmares after trauma, or lying awake with hopelessness are different problems than a busy head, and they respond to different help — including treatments that work well, like CBT for insomnia, which is more effective long-term than most people expect.
+Chronic insomnia, panic at night, nightmares after trauma, or lying awake with hopelessness are different problems than a busy head, and they respond to different help — including treatments that work well, like CBT for insomnia, which a major clinical guideline puts ahead of medication as the first treatment for chronic insomnia in adults.
 
 If most nights look like this, that is worth taking to a professional. Not because you failed at the seven things. Because the right tool exists and it is bigger than a worksheet.
 
