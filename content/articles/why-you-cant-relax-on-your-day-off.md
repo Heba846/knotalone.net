@@ -2,7 +2,7 @@
 title: Why you can't relax on your day off
 slug: why-you-cant-relax-on-your-day-off
 date: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-31
 summary: Nothing is due. Nobody needs anything. And you have checked your phone eleven times and done a load of washing you did not need to do. Rest requires a signal you are not sending.
 answer: You cannot relax on a day off because your nervous system has not been told the demand is over. Open loops keep attention engaged, unearned rest feels risky if worth was tied to output, and a body used to constant activation reads stillness as something being wrong.
 tags: [overthinking, healing]
@@ -47,6 +47,8 @@ The guilt feels like evidence that you should be working. It is not. It is the s
 A system that has been running at pace all week does not stop because the week did. Activation has momentum, and for a body used to it, **stillness is unfamiliar** — and unfamiliar gets read as a warning.
 
 Which is why the first quiet hour often produces restlessness and then a thought to pin it on: the work thing, the message, the thing from last year. The feeling arrives first. The content is recruited afterwards.
+
+The same momentum shows up at the other end of the week. When a long push finally ends, the quiet that follows can land as flatness rather than rest — that has [its own mechanism](/articles/why-finishing-something-leaves-you-flat/), and it is not a sign the work was pointless.
 
 And there is a quieter version of this. If being busy has been keeping something at a distance — grief, a decision you have not made, a relationship that is not working — then stillness removes the noise, and the thing comes forward. For some people that is the entire reason Saturday is unbearable, and no rest technique touches it.
 
