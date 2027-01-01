@@ -2,7 +2,7 @@
 title: How long does it take to get over someone? The honest answer
 slug: how-long-to-get-over-someone
 date: 2026-11-15
-updated: 2026-11-15
+updated: 2027-01-01
 summary: There is a number people repeat and it is not based on anything. Here is what the research actually suggests, why weeks two to six are usually the worst, and the three measures that tell you whether you are moving.
 answer: There is no fixed timeline. Most people report the sharpest pain easing within the first three months, with meaningful recovery over several months to a year depending on the length of the relationship, how it ended and what else it took with it. Progress shows up as shorter dips, not as the absence of them.
 tags: [breakups, healing]
@@ -14,6 +14,9 @@ faq3_q: Why is week three worse than week one?
 faq3_a: The first days usually come with shock, adrenaline, logistics and people checking in — all of which blunt the edges. When that clears, the absence arrives in full and the messages stop. Most people read the dip as going backwards when it is the normal shape of the curve.
 faq4_q: How do I know if I am actually getting over someone?
 faq4_a: Measure three things, not your mood: how long each dip lasts compared with last month, how fast you recognise what is happening, and what you do while you are in it. If a spiral that cost five days now costs an evening, that is recovery, even when the feeling is identical.
+source1: Eastwick, P. W., Finkel, E. J., Krishnamurti, T. & Loewenstein, G. (2008). Mispredicting distress following romantic breakup: Revealing the time course of the affective forecasting error. Journal of Experimental Social Psychology, 44(3), 800-807. | https://doi.org/10.1016/j.jesp.2007.07.001
+source2: Fisher, H. E., Brown, L. L., Aron, A., Strong, G. & Mashek, D. (2010). Reward, addiction, and emotion regulation systems associated with rejection in love. Journal of Neurophysiology, 104(1), 51-60. | https://doi.org/10.1152/jn.00784.2009
+source3: Kross, E., Berman, M. G., Mischel, W., Smith, E. E. & Wager, T. D. (2011). Social rejection shares somatosensory representations with physical pain. Proceedings of the National Academy of Sciences, 108(15), 6270-6275. | https://doi.org/10.1073/pnas.1102693108
 ---
 
 Somebody will tell you six months. Somebody else will tell you half the length of the relationship. Someone on the internet will say it took them two years and someone else will say three weeks and a haircut.
@@ -22,12 +25,12 @@ None of those are answers. Here is what can honestly be said.
 
 ## The honest version
 
-**The acute phase** — the part with the physical texture, the 4am waking, the checking — usually eases within the first weeks to a couple of months. Studies following people through breakups generally find distress declining fairly steeply over the first months, with the steepest drop early once contact actually stops.
+**The acute phase** — the part with the physical texture, the 4am waking, the checking — usually eases within the first weeks to a couple of months. In the study that followed people week by week through the first ten weeks after a breakup, distress fell steadily from the start, and it fell faster than the people going through it had expected.
 
 **Full recovery** — meaning the person becomes a part of your history rather than an open question — takes longer, and scales with four things:
 
 - **How long it was.** More shared routine means more things to rebuild.
-- **Whether you were left.** Being left tends to hurt longer, partly because it comes with unanswered questions, and unanswered questions keep the file open.
+- **Whether you were left.** The people whose partner ended it were the most wrong about how bad it would be: they expected more distress than they felt, and their distress dropped faster than they predicted. The people who did the ending themselves were the accurate ones — their forecast and their experience lined up almost exactly.
 - **How much of your identity it held.** If your weekends, your plans and your idea of the next five years were joint, you are grieving a self as well as a person.
 - **Whether contact has actually stopped.** This is the one that moves the number most, and the one most people quietly refuse to change.
 
@@ -37,9 +40,9 @@ So: weeks for the worst of it, months for most of it, around a year for a long a
 It is not from any study. It circulates because it sounds measurable. The harm is real: it either makes you panic for being behind, or convinces you to dismiss grief that has not finished. Delete it.
 :::
 
-## Why weeks two to six are usually the worst
+## Why the middle weeks can feel worse than the first
 
-Almost nobody is warned about this, so when it happens they conclude they are failing.
+Averages decline; individual weeks do not. The study above describes an average across a group, and averages hide the week that goes sideways. In practice the second to sixth week is where a lot of people feel worse rather than better — that is a pattern from the room, not a finding from the data, and it is worth knowing so you do not read it as failure.
 
 **Week one** comes with shock, adrenaline and logistics — who tells whom, moving the things, sorting the practicalities. Friends check in constantly. There is a strange energy to it. Some people even feel oddly fine.
 
