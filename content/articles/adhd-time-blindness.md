@@ -2,7 +2,7 @@
 title: ADHD time blindness — why "five minutes" is never five minutes
 slug: adhd-time-blindness
 date: 2026-11-15
-updated: 2026-11-15
+updated: 2027-01-01
 summary: Time comes in two settings: now, and not now. That is not an excuse and it is not disorganisation — it is a real difference in how time is sensed, and it responds to design rather than to effort.
 answer: Time blindness is difficulty sensing how much time has passed and how much remains. Time registers as "now" or "not now" rather than as a measurable distance, so an hour of hyperfocus feels like ten minutes and a task due Friday does not exist until Thursday night.
 tags: [adhd, overthinking]
@@ -14,6 +14,9 @@ faq3_q: How do I fix time blindness?
 faq3_a: You do not fix the sense; you replace it with something outside your head. Analogue timers you can see, alarms for the start of a task rather than the end, time estimates written down and compared with what actually happened, and buffers built in by default. External time works when internal time does not.
 faq4_q: Why do I always underestimate how long things take?
 faq4_a: Because planning uses an imagined, frictionless version of the task — the planning fallacy, which affects everyone and hits harder when the sense of elapsed time is already unreliable. Writing your estimate beside the real duration, a few times, builds a correction factor you can actually trust.
+source1: Toplak, M. E., Dockstader, C. & Tannock, R. (2006). Temporal information processing in ADHD: Findings to date and new methods. Journal of Neuroscience Methods, 151(1), 15-29. | https://doi.org/10.1016/j.jneumeth.2005.09.018
+source2: Zheng, Q., Wang, X., Chiu, K. Y. & Shum, K. K. (2022). Time perception deficits in children and adolescents with ADHD: A meta-analysis. Journal of Attention Disorders, 26(2), 267-281. | https://doi.org/10.1177/1087054720978557
+source3: Buehler, R., Griffin, D. & Ross, M. (1994). Exploring the planning fallacy: Why people underestimate their task completion times. Journal of Personality and Social Psychology, 67(3), 366-381. | https://doi.org/10.1037/0022-3514.67.3.366
 ---
 
 "Five more minutes" was forty.
@@ -35,7 +38,7 @@ A deadline on Friday is not-now on Tuesday. It is not a lesser emergency than Th
 Most time-management advice assumes you can feel next Friday from here. That is precisely the sense that is unreliable.
 
 ::: science What is actually different
-Time perception leans on the same executive machinery as working memory and self-regulation, which is exactly where ADHD shows its differences. Studies of time estimation and reproduction fairly consistently find people with ADHD less accurate — both over- and under-estimating, with the error growing as intervals get longer. The sense is noisy, not absent. And a noisy signal is worth less than no signal, because you still trust it.
+Time processing in ADHD has been linked to the prefrontal, basal ganglia and cerebellar systems — the same machinery involved in working memory and self-regulation. A meta-analysis of 27 studies found children and adolescents with ADHD judged time less accurately and less precisely than their peers, with a tendency to overestimate how much time had passed. That pooled evidence comes from younger samples; adult studies point the same way but there are fewer of them. The sense is noisy, not absent — and a noisy signal is worth less than no signal, because you still trust it.
 :::
 
 ## The four ways it shows up
@@ -44,7 +47,7 @@ Time perception leans on the same executive machinery as working memory and self
 
 **Transitions take a tax.** "I'll come in a second" is sincere. The problem is not the willingness to stop — it is that stopping requires noticing that enough time has passed, and that notification never arrives.
 
-**Estimates are fiction.** Everyone underestimates tasks; it is one of the most reliable findings in planning research. Add an unreliable internal clock and the error compounds, which is how a "quick" errand eats an afternoon.
+**Estimates are fiction.** Everyone underestimates their own tasks — the planning fallacy — while judging other people's more realistically. Add an unreliable internal clock and the error compounds, which is how a "quick" errand eats an afternoon.
 
 **Waiting mode.** A dentist appointment at 3pm destroys the entire day, because something that must be attended to later sits in the *now* category and refuses to move. The hours before it cannot be used for anything, and from outside this looks like procrastination.
 
@@ -68,7 +71,7 @@ Set it for the moment you must *begin*: not "dinner at 7", but "start cooking, 6
 
 Write down how long you think a task will take. Then write what it actually took. Do not improve anything yet, just collect.
 
-After a week you will have a personal multiplier — most people land somewhere between 1.5x and 2.5x. You do not have to learn to estimate accurately. You have to learn your own correction factor and then apply it like a conversion rate.
+After a week you will have a personal multiplier — most people land somewhere between 1.5x and 2.5x. You do not have to learn to estimate accurately. You have to learn your own correction factor and then apply it like a conversion rate. In the original research on the planning fallacy, the bias disappeared for the people who were told to connect their predictions to what had actually happened last time. That is the whole exercise.
 
 ### 4. Build buffer in by default
 
